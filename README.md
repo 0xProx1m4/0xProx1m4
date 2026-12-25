@@ -8,7 +8,7 @@
   <a href="mailto:perso@codebyemilien.fr">Email</a>
 </p>
 
-I'm a 3rd-year networks and telecoms student (BUT Réseaux & Télécoms) at the Université de Pau, France, with a strong interest in **cybersecurity**.
+I'm a 3rd-year networks and telecoms student (BUT Réseaux & Télécoms), with a strong interest in **cybersecurity**.
 
 I also play CTFs: my team finished **5th on-site at [Mars@Hack 2026](https://codebyemilien.fr/articles/mars_hack2026/)**. These days I'm building **Opticore**.
 
