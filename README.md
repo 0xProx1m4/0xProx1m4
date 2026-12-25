@@ -10,8 +10,6 @@
 
 I'm a 3rd-year networks and telecoms student (BUT Réseaux & Télécoms). I'm interested in **cybersecurity**, **networking** and **IT projects** in general.
 
-I also play CTFs: my team finished **5th on-site at [Mars@Hack 2026](https://codebyemilien.fr/articles/mars_hack2026/)**.
-
 ### Tools I use
 
 **Code** &nbsp; Python, PHP, JavaScript, HTML/CSS, FastAPI, MongoDB, Docker, Arduino<br />
